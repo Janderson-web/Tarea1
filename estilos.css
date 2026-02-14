@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CENTRAR TODO EL CONTENIDO EN PANTALLA */
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(imagenes/fondo.jpg) no-repeat center center / cover;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+    width: 700px;
+    min-height: 500px;
+    background-color: white;
+    padding: 40px;
+    border: 5px solid black;
+    border-radius: 20px;
+
+    /* CENTRADO INTERNO */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITULO */
+h2 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* INPUT CENTRADO */
+input{
+    width: 80%;
+    height: 50px;
+    font-size: 25px;
+    margin: 15px 0;
+    padding: 10px;
+    border: 4px solid gray;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* BOTON CENTRADO */
+button{
+    width: 180px;
+    height: 60px;
+    margin-top: 10px;
+    color: white;
+    background-color: rgb(33, 33, 77);
+    font-size: 22px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* LISTA DE TAREAS */
+#lista-de-tareas {
+    width: 100%;
+    margin-top: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TAREA */
+.tarea {
+    width: 90%;
+    font-size: 22px;
+    padding: 12px 15px;
+    margin-top: 12px;
+    color: white;
+    background-color: blue;
+    border: 2px solid black;
+    border-radius: 10px;
+
+    /* CONTENIDO CENTRADO */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* TAREA COMPLETADA */
+.tarea.completada {
+    text-decoration: line-through;
+    background-color: black;
+    border: none;
+}
+
+/* TEXTO DE LA TAREA */
+.tarea p {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+    word-wrap: break-word;
+}
+
+/* ICONOS */
+.iconos {
+    display: flex;
+    align-items: center;
+}
+
+/* ICONOS GENERALES */
+i {
+    margin-left: 8px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+/* COLORES */
+.icono-completar{
+    color: rgb(0, 255, 0);
+}
+
+.icono-editar {
+    color: yellow;
+}
+
+.icono-eliminar {
+    color: white;
+}
+
+/* HOVER */
+.icono-completar:hover,
+.icono-editar:hover,
+.icono-eliminar:hover{
+    background-color: white;
+    color: black;
+}
